@@ -1,0 +1,16 @@
+# Build outputs
+target/
+dist/
+node_modules/
+*.log
+
+# IDE & OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Environment secrets
+.env
+.env.*
+!.env.example
